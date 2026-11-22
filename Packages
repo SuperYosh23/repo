@@ -165,3 +165,37 @@ Size: 261244
 MD5sum: 69e9ddf82bc24453c5403ee57e7a5834
 SHA1: 43bc97b562da9c6dc8484eeb63acae44960a7655
 SHA256: 5a9872ffb80e26b4b2c5cc5346538f36fba80f62590c09c07dfa387518d176ca
+
+Package: com.yourname.celesteclassic4
+Name: Celeste Classic 4
+Version: 0.1.8-1
+Architecture: iphoneos-arm
+Depends: firmware (>= 4.0)
+Maintainer: yourname
+Author: yourname
+Section: Games
+Description: Celeste Classic (ccleste) port for iOS 4
+Filename: debs/com.yourname.celesteclassic4_0.1.8-1_iphoneos-arm.deb
+Size: 4066230
+MD5sum: f8f1ccd6f03a798293fbd6e19f8fb7c6
+SHA1: 2c88bea85c5986126ea75dbc156cad28521724d7
+SHA256: f1f496353a769dc3cce8bb4eea7770d65b7c172617f6e85ddc23d6bd04c88888
+
+Package: com.yourname.flappybird4
+Name: Flappy 4
+Version: 1.9.1-1
+Architecture: iphoneos-arm
+Maintainer: Your Name <you@example.com>
+Author: Your Name
+Section: Games
+Description: Pixel-perfect Flappy Bird port for iOS 4
+ A faithful port of the original com.dotgears Flappy Bird to plain UIKit and
+ Core Graphics. Uses the original atlas sprites and sound effects, the
+ original 288x512 coordinate space and physics constants, medals, score
+ panel and menu. No dependencies, no substrate, no modern APIs.
+ Runs on iOS 4.0+ on armv7 devices (iPhone 3GS, 4, iPod touch 4G+, iPad).
+Filename: debs/com.yourname.flappybird4_1.9.1-1_iphoneos-arm.deb
+Size: 580196
+MD5sum: f0d92be0b67fd51050fd7c4091940278
+SHA1: 4fb30e1ae922c5b7e76dc06ba5121532b1110378
+SHA256: 78aefbe72e83ca8139a82a8ab161b7686a114768c6959a89e3406be9a7a047dc
