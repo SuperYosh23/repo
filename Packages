@@ -120,6 +120,23 @@ MD5sum: dfd0584b34549df2942d829048a5fd4f
 SHA1: 5de87ec7e5c9850bfb88ef9d7452b7893a21dfa1
 SHA256: 3d69c6c48562e98c76dc6e43715fae4c4ccf105a2cac56097af1f99bd54295f4
 
+Package: com.legacymusic.app.ios4
+Name: audioNINJA mobile (iOS 4/5)
+Version: 14-15+debug
+Architecture: iphoneos-arm
+Conflicts: com.legacymusic.app, com.legacymusic.app.rootless
+Replaces: com.legacymusic.app, com.legacymusic.app.rootless
+Installed-Size: 6712
+Maintainer: superyosh23
+Author: superyosh23
+Section: Multimedia
+Description: YouTube Music client for legacy iOS devices (iOS 4.0-5.x)
+Filename: debs/com.legacymusic.app.ios4_14-15+debug_iphoneos-arm.deb
+Size: 2564964
+MD5sum: 950f0ac1c461efc3353fde15953f1325
+SHA1: 78bd96257717d975faef20e46ffb8d9204c82c01
+SHA256: d98c787c3a79736b6f2216536468bf26c9df6aade7c2c16528456e349d352c70
+
 Package: com.legacymusic.app.rootless
 Name: audioNINJA Legacy (Rootless)
 Version: 10-9+debug
