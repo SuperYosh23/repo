@@ -6,20 +6,20 @@ Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
-Date: Sun, 13 Dec 2026 19:27:00 UTC
-Valid-Until: Sun, 27 Dec 2026 19:27:00 UTC
+Date: Sun, 13 Dec 2026 19:27:11 UTC
+Valid-Until: Sun, 27 Dec 2026 19:27:11 UTC
 
 MD5Sum:
  bbddf763e90e7e92790f61638d017ca4     8722 Packages
- 9f45101e016351b3941686c9ceb7514c     2702 Packages.gz
+ a19cda8f6e86eb1227ff4297c845a5b3     2702 Packages.gz
  6bba1e399bc7ef352749db1acc4f5363     2777 Packages.bz2
 
 SHA1:
  787a01706274738678fe9d4084e2dc5837ea0f9f     8722 Packages
- 56a1659095637c95f7678d6f566cfa8d6a2aef52     2702 Packages.gz
+ 9f1899081a24f9ca3494ebb7ab1e3278d5f217f2     2702 Packages.gz
  ed4d04d077f639ea7cede9945ac534a225ffcf08     2777 Packages.bz2
 
 SHA256:
  f9604f8d77cc93a553bbb45d17ade7c1c5873d4498b8685c8f3d03ab144d9979     8722 Packages
- 5d70665051afd6c9b237d8b475f241ad33227bff94353c2dd4930dd132f025ef     2702 Packages.gz
+ 5a7d0f7b28f5f2eea7fc35ae600a926ec718d31ed820ed654342436f68e7e266     2702 Packages.gz
  5ad17ecb38a122c85af016354003fbc8797ee7ea15786c3b8fa31e3dbd16373b     2777 Packages.bz2
