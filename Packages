@@ -104,6 +104,36 @@ SHA1: 2b6f06a4c794eb23d109ef71ace2aaac625786ea
 SHA256: bdfa3e45e57a9ee5c479f0d70e21565c88aa7ee2236d5939d6ae8ac189be009d
 
 Package: com.legacymusic.app
+Name: audioNINJA mobile
+Version: 16-1+debug
+Architecture: iphoneos-arm
+Installed-Size: 14560
+Maintainer: superyosh23
+Author: superyosh23
+Section: Multimedia
+Description: YouTube Music client for legacy iOS devices
+Filename: debs/com.legacymusic.app_16-1+debug_iphoneos-arm.deb
+Size: 2820402
+MD5sum: 014fcbbe23096a4d2173da90e0ca0d9e
+SHA1: 3adde9f0feba477ebf182062c3b0bad96bd4cd36
+SHA256: 0c54277e6e528fde2609a3c8e06a90f622beac0603dccfaae5dfb596826d6bc6
+
+Package: com.legacymusic.app
+Name: audioNINJA mobile
+Version: 16-2+debug
+Architecture: iphoneos-arm
+Installed-Size: 7144
+Maintainer: superyosh23
+Author: superyosh23
+Section: Multimedia
+Description: YouTube Music client for legacy iOS devices
+Filename: debs/com.legacymusic.app.ios4_16-1+debug_iphoneos-arm.deb
+Size: 2705848
+MD5sum: 2642642651c7f29888d24ae273bfe5e2
+SHA1: 7368ab5009cd4a5fe71a1df6d3a97d6f3df24294
+SHA256: e131e71553d6565a21962ea094d866c373b9f277182e1b1fc0d5928a29b1315c
+
+Package: com.legacymusic.app
 Name: audioNINJA Legacy
 Version: 7-28+debug
 Architecture: iphoneos-arm
@@ -241,6 +271,21 @@ Size: 2618696
 MD5sum: fadab14ebc06ba2e4cc40248bbbced0a
 SHA1: 1b481e6d8b57168dcd21b8ae804dc1af890786d6
 SHA256: 6daea253c0de1ba249e20cd26a5af1a645069b12361a60a6c944a3eefd97ea0f
+
+Package: com.legacymusic.app.rootless
+Name: audioNINJA Legacy (Rootless)
+Version: 16-1+debug
+Architecture: iphoneos-arm64
+Installed-Size: 8812
+Maintainer: superyosh23
+Author: superyosh23
+Section: Multimedia
+Description: YouTube Music client for legacy iOS devices (rootless jailbreaks, iOS 15+)
+Filename: debs/com.legacymusic.app.rootless_16-1+debug_iphoneos-arm64.deb
+Size: 2619476
+MD5sum: b72fc5cc3cd7bb20df04e0e5483309c2
+SHA1: 2d78d5f2de1895ff126af1b85b330ee5e9defc5f
+SHA256: f33b84e1cecc41c2b2323bd77ad668e03ac16c5dfa2389bf3f20984ddd247ef7
 
 Package: com.superyosh23.veryoriginalblockgame
 Name: Very Original Block Game
