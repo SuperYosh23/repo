@@ -6,20 +6,20 @@ Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
-Date: Sun, 20 Dec 2026 17:40:23 UTC
-Valid-Until: Sun, 03 Jan 2027 17:40:23 UTC
+Date: Sun, 20 Dec 2026 17:40:49 UTC
+Valid-Until: Sun, 03 Jan 2027 17:40:49 UTC
 
 MD5Sum:
  c5eb08ca3affa9235c579e656430475e    11748 Packages
- 04597b2128f5eb97fceff9383526d44b     3357 Packages.gz
+ 72cc3b7a4fe7f8f727aabe936bfa560d     3357 Packages.gz
  a71973243389a53bce0d52c8cc30cf76     3354 Packages.bz2
 
 SHA1:
  5aca8bf920957f53c5df79ca70f104611f49bf0a    11748 Packages
- 6b874381c2451f35da64d9d9345a885737421d86     3357 Packages.gz
+ 890bd791bce92dc2b7441137c802516ee5fe329f     3357 Packages.gz
  78188a64bb347d3a5d1a48de0ccd0e638642fa4d     3354 Packages.bz2
 
 SHA256:
  f95138988d0e2d245c159f5a1ae61c8792361966b5cdf6a3bed00d6383731b40    11748 Packages
- 28faadffdee995255b637b2e4976e76bb45512aa126bdb2386961be282e95aab     3357 Packages.gz
+ 1136a7d420ce092bcf9198550e24dea85ff64e7168a57b13a68a868ab46efe10     3357 Packages.gz
  38b1a10023ef75262034cdf2eda40cc0ec54aa82f83cb6983ebba167e9547f52     3354 Packages.bz2
