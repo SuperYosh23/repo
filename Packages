@@ -74,6 +74,36 @@ SHA1: bead54d26daf6bfe554f3a1b331dcdc72f021ad2
 SHA256: 8bd7b250277801c2529d8dc8f80e3717e178b0775e24de42d81ec075aa995c40
 
 Package: com.legacymusic.app
+Name: audioNINJA mobile
+Version: 15-3+debug
+Architecture: iphoneos-arm
+Installed-Size: 14560
+Maintainer: superyosh23
+Author: superyosh23
+Section: Multimedia
+Description: YouTube Music client for legacy iOS devices
+Filename: debs/com.legacymusic.app_15-3+debug_iphoneos-arm.deb
+Size: 2818840
+MD5sum: c4777cb6923a88dce8277ecef3996688
+SHA1: d253794520250ac3511a2174f95749f95ba9d4cb
+SHA256: 55a4b51d965ceb2d936c6ae762762889b8118b32f2994e40fa06a84293264ab4
+
+Package: com.legacymusic.app
+Name: audioNINJA mobile
+Version: 15-4+debug
+Architecture: iphoneos-arm
+Installed-Size: 7144
+Maintainer: superyosh23
+Author: superyosh23
+Section: Multimedia
+Description: YouTube Music client for legacy iOS devices
+Filename: debs/com.legacymusic.app.ios4_15-3+debug_iphoneos-arm.deb
+Size: 2705790
+MD5sum: 58756cffa388bcd96c40977991212bac
+SHA1: 2b6f06a4c794eb23d109ef71ace2aaac625786ea
+SHA256: bdfa3e45e57a9ee5c479f0d70e21565c88aa7ee2236d5939d6ae8ac189be009d
+
+Package: com.legacymusic.app
 Name: audioNINJA Legacy
 Version: 7-28+debug
 Architecture: iphoneos-arm
@@ -196,6 +226,21 @@ Size: 2174128
 MD5sum: 48f63b13df64c70ec3448e8142076330
 SHA1: 47ab9f75c28ada1eb1307fa7364f5b674632fda4
 SHA256: 9fae65d917ac8417f44423106ee6050420fd1c0824c540ed17515645aadfd678
+
+Package: com.legacymusic.app.rootless
+Name: audioNINJA Legacy (Rootless)
+Version: 15-3+debug
+Architecture: iphoneos-arm64
+Installed-Size: 8812
+Maintainer: superyosh23
+Author: superyosh23
+Section: Multimedia
+Description: YouTube Music client for legacy iOS devices (rootless jailbreaks, iOS 15+)
+Filename: debs/com.legacymusic.app.rootless_15-3+debug_iphoneos-arm64.deb
+Size: 2618696
+MD5sum: fadab14ebc06ba2e4cc40248bbbced0a
+SHA1: 1b481e6d8b57168dcd21b8ae804dc1af890786d6
+SHA256: 6daea253c0de1ba249e20cd26a5af1a645069b12361a60a6c944a3eefd97ea0f
 
 Package: com.superyosh23.veryoriginalblockgame
 Name: Very Original Block Game
