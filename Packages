@@ -128,10 +128,10 @@ Author: superyosh23
 Section: Multimedia
 Description: YouTube Music client for legacy iOS devices
 Filename: debs/com.legacymusic.app_16-5+debug_iphoneos-arm.deb
-Size: 2823544
-MD5sum: e259a4f8c3a146d3cc788dfd584b24af
-SHA1: c993e1fc263374d7d9c98f805c09b78ce8dbcfd7
-SHA256: 501cc04affb9c566b3cf0d1d44be2c94229a1cf1f0bb94324db25159a98388a7
+Size: 2822692
+MD5sum: bc893e2d26c0aadf130f87bf62999e46
+SHA1: 4b25bcab8d98335b43fa5e8182bb00897b6eb9b0
+SHA256: 089818d85d5266d9f33ee17cb59c5005f64d0d4ee7046c02fd1d007ef5a1e1dd
 
 Package: com.legacymusic.app
 Name: audioNINJA Legacy
