@@ -107,6 +107,21 @@ Package: com.legacymusic.app
 Name: audioNINJA mobile
 Version: 16-5+debug
 Architecture: iphoneos-arm
+Installed-Size: 7144
+Maintainer: superyosh23
+Author: superyosh23
+Section: Multimedia
+Description: YouTube Music client for legacy iOS devices
+Filename: debs/com.legacymusic.app.ios4_16-5+debug_iphoneos-arm.deb
+Size: 2705426
+MD5sum: cb5dac287cb675776fbf90854b8db329
+SHA1: 4920f4058d308440f096f80f229db855c96898d7
+SHA256: 4d24a51f6410a2d0a224bb68ab7a7b6f9f7f3b1c303495f46ed834258f0f90f7
+
+Package: com.legacymusic.app
+Name: audioNINJA mobile
+Version: 16-5+debug
+Architecture: iphoneos-arm
 Installed-Size: 14560
 Maintainer: superyosh23
 Author: superyosh23
@@ -117,21 +132,6 @@ Size: 2823422
 MD5sum: dfceeef16f69b9cff59f99e7de428e1f
 SHA1: 78bcc194a4a182ff446e98376570eb467ace5062
 SHA256: 4a2e82bf1032cae256e12afad8e5a80f2bd9ee0410bbef61098bde09148da0ff
-
-Package: com.legacymusic.app
-Name: audioNINJA mobile
-Version: 16-6+debug
-Architecture: iphoneos-arm
-Installed-Size: 7144
-Maintainer: superyosh23
-Author: superyosh23
-Section: Multimedia
-Description: YouTube Music client for legacy iOS devices
-Filename: debs/com.legacymusic.app.ios4_16-5+debug_iphoneos-arm.deb
-Size: 2705452
-MD5sum: a67e61b551bc4cc63befff0164ee5186
-SHA1: 8cedb1323a92c47cd08a812ec64d070e7be37e85
-SHA256: 0d07c9673b31a0a57203a0f4ed186d255a198f137d48c91348803c2f315412f5
 
 Package: com.legacymusic.app
 Name: audioNINJA Legacy
