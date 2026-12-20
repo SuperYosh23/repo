@@ -113,10 +113,10 @@ Author: superyosh23
 Section: Multimedia
 Description: YouTube Music client for legacy iOS devices
 Filename: debs/com.legacymusic.app.ios4_16-5+debug_iphoneos-arm.deb
-Size: 2705774
-MD5sum: e14deae9356e296fd1bd80ef169f295e
-SHA1: 39d3d20251eb9de41a280939ec19fb7b4cbe6e5e
-SHA256: a11b57f63bde328d54d053db3494fb21cb24eada763de4b6766fea20b84c0b07
+Size: 2705566
+MD5sum: 27102aa73fdece5ecc4c0d27cf37e41f
+SHA1: e4b37f4b6e8cfcad518297f055ac73e4e9224260
+SHA256: c5481dd121a9ee101e0aa0a1834d09eeeca064349e603e03f3ecd528fe587f58
 
 Package: com.legacymusic.app
 Name: audioNINJA mobile
@@ -128,10 +128,10 @@ Author: superyosh23
 Section: Multimedia
 Description: YouTube Music client for legacy iOS devices
 Filename: debs/com.legacymusic.app_16-5+debug_iphoneos-arm.deb
-Size: 2823752
-MD5sum: 1d8e43022b7fcc70156eca46711a319a
-SHA1: 5ecb5ce31422229d021909a7fb3ef01999f56a10
-SHA256: f470e4681bd591b5dc7acc8f37a94d978b33684c3121aad7028a348637c17473
+Size: 2823544
+MD5sum: e259a4f8c3a146d3cc788dfd584b24af
+SHA1: c993e1fc263374d7d9c98f805c09b78ce8dbcfd7
+SHA256: 501cc04affb9c566b3cf0d1d44be2c94229a1cf1f0bb94324db25159a98388a7
 
 Package: com.legacymusic.app
 Name: audioNINJA Legacy
@@ -282,10 +282,10 @@ Author: superyosh23
 Section: Multimedia
 Description: YouTube Music client for legacy iOS devices (rootless jailbreaks, iOS 15+)
 Filename: debs/com.legacymusic.app.rootless_16-5+debug_iphoneos-arm64.deb
-Size: 2618238
-MD5sum: e26dbc943565171b025b44b2e966c092
-SHA1: 78e8db59129a8a11bbad847abc1000e0f4e02719
-SHA256: 4c4df70da2602ae90023bc8471311ee1f22515793b314615b1829abb13172731
+Size: 2618036
+MD5sum: b86eb41e3ca74080d9dd30fa7fffafe9
+SHA1: 7d128f88c308db6bdf21c7d83f5c766129b1dc4b
+SHA256: 3a58da19186fffb65b1bd56f30d092f096b909068b1a05ab3dc6391f8bdd76ff
 
 Package: com.superyosh23.veryoriginalblockgame
 Name: Very Original Block Game
